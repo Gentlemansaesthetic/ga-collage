@@ -1,0 +1,109 @@
+{
+ "ran_at": 1798218973,
+ "date": "2026-12-25",
+ "sources": [
+  {
+   "name": "Luca Faloni",
+   "ok": false,
+   "error": "This shop blocks automatic visits."
+  },
+  {
+   "name": "Drake's",
+   "ok": true,
+   "products": 1500,
+   "usable": 779,
+   "new": 17,
+   "rejected": 0
+  },
+  {
+   "name": "The Armoury",
+   "ok": false,
+   "error": "No product list found here. It may not be a Shopify shop, or the address is wrong."
+  },
+  {
+   "name": "Colhay's",
+   "ok": true,
+   "products": 79,
+   "usable": 58,
+   "new": 3,
+   "rejected": 0
+  },
+  {
+   "name": "Private White V.C.",
+   "ok": true,
+   "products": 281,
+   "usable": 62,
+   "new": 6,
+   "rejected": 1
+  },
+  {
+   "name": "Sunspel",
+   "ok": true,
+   "products": 1500,
+   "usable": 204,
+   "new": 11,
+   "rejected": 0
+  },
+  {
+   "name": "Anglo-Italian",
+   "ok": true,
+   "products": 303,
+   "usable": 236,
+   "new": 16,
+   "rejected": 0
+  },
+  {
+   "name": "Common Projects",
+   "ok": false,
+   "error": "Could not reach this shop."
+  },
+  {
+   "name": "Baudoin & Lange",
+   "ok": true,
+   "products": 249,
+   "usable": 119,
+   "new": 3,
+   "rejected": 0
+  },
+  {
+   "name": "D.S. & Durga",
+   "ok": true,
+   "products": 103,
+   "usable": 19,
+   "new": 0,
+   "rejected": 0
+  },
+  {
+   "name": "Jacques Marie Mage",
+   "ok": true,
+   "products": 489,
+   "usable": 102,
+   "new": 1,
+   "rejected": 0
+  },
+  {
+   "name": "Garrett Leight",
+   "ok": true,
+   "products": 207,
+   "usable": 123,
+   "new": 2,
+   "rejected": 0
+  }
+ ],
+ "notes": [
+  "No watches yet: the shops on the list do not sell them. Add a few by hand in the app (paste a link); they are reused in many outfits."
+ ],
+ "pool": {
+  "top": 87,
+  "shoes": 69,
+  "eyewear": 20,
+  "outer": 58,
+  "fragrance": 19,
+  "pants": 79,
+  "small": 36,
+  "base": 8
+ },
+ "outfits": 10,
+ "missing": [],
+ "seconds": 504
+}
